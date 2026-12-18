@@ -1,25 +1,19 @@
-@page
 @model EvaluacionParcial2.Models.Doctore
+
 @{
-    ViewData["Title"] = "Details";
+    ViewData["Title"] = "Detalle del doctor";
 }
 
-<h1>Doctor Details</h1>
-
-<div>
-    <h4>@Model.Nombres @Model.Apellidos</h4>
-    <hr />
-    <dl class="row">
-        <dt class="col-sm-2">Id</dt>
-        <dd class="col-sm-10">@Html.DisplayFor(model => model.Id)</dd>
-        <dt class="col-sm-2">Nombres</dt>
-        <dd class="col-sm-10">@Html.DisplayFor(model => model.Nombres)</dd>
-        <dt class="col-sm-2">Apellidos</dt>
-        <dd class="col-sm-10">@Html.DisplayFor(model => model.Apellidos)</dd>
-        <dt class="col-sm-2">Edad</dt>
-        <dd class="col-sm-10">@Html.DisplayFor(model => model.Edad)</dd>
-        <dt class="col-sm-2">Sexo</dt>
-        <dd class="col-sm-10">@Html.DisplayFor(model => model.Sexo)</dd>
-    </dl>
-</div>
-<a asp-action="Index">Back to List</a>
+<h1>Detalle del doctor</h1>
+<dl class="details-panel row">
+    <dt class="col-sm-3">Nombre</dt>
+    <dd class="col-sm-9">@Model.Nombre</dd>
+    <dt class="col-sm-3">Apellido</dt>
+    <dd class="col-sm-9">@Model.Apellido</dd>
+    <dt class="col-sm-3">Especialidad</dt>
+    <dd class="col-sm-9">@Model.Especialidad</dd>
+    <dt class="col-sm-3">Teléfono</dt>
+    <dd class="col-sm-9">@Model.Telefono</dd>
+</dl>
+<a asp-action="Edit" asp-route-id="@Model.DoctorId" class="btn btn-primary">Editar</a>
+<a asp-action="Index" class="btn btn-secondary">Volver</a>

@@ -1,0 +1,14 @@
+@model EvaluacionParcial2.Models.Doctore
+
+@{
+    ViewData["Title"] = "Eliminar doctor";
+}
+
+<h1>Eliminar doctor</h1>
+<p>¿Confirma que desea eliminar al doctor @Model.Nombre @Model.Apellido?</p>
+<div asp-validation-summary="All" class="text-danger"></div>
+<form asp-action="Delete" method="post" class="form-panel">
+    <input type="hidden" name="id" value="@Model.DoctorId" />
+    <button type="submit" class="btn btn-danger">Eliminar</button>
+    <a asp-action="Index" class="btn btn-secondary">Cancelar</a>
+</form>

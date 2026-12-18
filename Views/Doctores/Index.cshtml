@@ -1,40 +1,39 @@
-@page
-@model EvaluacionParcial2.Models.Doctore
+@model IEnumerable<EvaluacionParcial2.Models.Doctore>
+
 @{
-    ViewData["Title"] = "Index";
+    ViewData["Title"] = "Doctores";
 }
 
-<h1>Doctores</h1>
-<p>
-    <a asp-action="Create" class="btn btn-primary">Create New</a>
-</p>
-
-<table class="table">
-    <thead>
-        <tr>
-            <th>@Html.DisplayNameFor(model => model.Id)</th>
-            <th>@Html.DisplayNameFor(model => model.Nombres)</th>
-            <th>@Html.DisplayNameFor(model => model.Apellidos)</th>
-            <th>@Html.DisplayNameFor(model => model.Edad)</th>
-            <th>@Html.DisplayNameFor(model => model.Sexo)</th>
-            <th></th>
-        </tr>
-    </thead>
-    <tbody>
-        @foreach (var item in Model)
-        {
+<div class="d-flex justify-content-between align-items-center mb-3">
+    <h1>Doctores</h1>
+    <a asp-action="Create" class="btn btn-primary">Registrar doctor</a>
+</div>
+<div class="table-responsive">
+    <table class="table table-striped align-middle">
+        <thead>
             <tr>
-                <td>@Html.DisplayFor(modelItem => item.Id)</td>
-                <td>@Html.DisplayFor(modelItem => item.Nombres)</td>
-                <td>@Html.DisplayFor(modelItem => item.Apellidos)</td>
-                <td>@Html.DisplayFor(modelItem => item.Edad)</td>
-                <td>@Html.DisplayFor(modelItem => item.Sexo)</td>
-                <th>
-                    <a asp-action="Details" asp-route-id="@item.Id">Details</a> |
-                    <a asp-action="Edit" asp-route-id="@item.Id">Edit</a> |
-                    <a asp-action="Delete" asp-route-id="@item.Id" onclick="return confirm('Delete?')">Delete</a>
-                </th>
+                <th>Nombre</th>
+                <th>Apellido</th>
+                <th>Especialidad</th>
+                <th>Teléfono</th>
+                <th>Acciones</th>
             </tr>
-        }
-    </tbody>
-</table>
+        </thead>
+        <tbody>
+            @foreach (var doctor in Model)
+            {
+                <tr>
+                    <td>@doctor.Nombre</td>
+                    <td>@doctor.Apellido</td>
+                    <td>@doctor.Especialidad</td>
+                    <td>@doctor.Telefono</td>
+                    <td>
+                        <a asp-action="Details" asp-route-id="@doctor.DoctorId">Ver</a> |
+                        <a asp-action="Edit" asp-route-id="@doctor.DoctorId">Editar</a> |
+                        <a asp-action="Delete" asp-route-id="@doctor.DoctorId">Eliminar</a>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+</div>

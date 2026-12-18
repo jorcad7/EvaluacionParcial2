@@ -1,8 +1,41 @@
 ﻿@{
-    ViewData["Title"] = "Home Page";
+    ViewData["Title"] = "Inicio";
 }
 
-<div class="text-center">
-    <h1 class="display-4">Welcome</h1>
-    <p>Learn about <a href="https://learn.microsoft.com/aspnet/core">building Web apps with ASP.NET Core</a>.</p>
-</div>
+<section class="hero-section p-4 p-md-5 mb-4 text-center">
+    <span class="badge rounded-pill text-bg-primary mb-3">Panel de administración</span>
+    <h1 class="display-5 fw-bold mb-3">Gestión Hospitalaria</h1>
+    <p class="lead mb-0">Organice la atención médica y gestione pacientes, profesionales y citas desde un solo lugar.</p>
+</section>
+
+<section aria-label="Módulos del sistema">
+    <div class="row g-4">
+        <div class="col-md-4">
+            <article class="dashboard-card card h-100">
+                <div class="card-body d-flex flex-column p-4">
+                    <h2 class="h4 card-title">Pacientes</h2>
+                    <p class="card-text text-secondary">Consulte y mantenga actualizada la información de los pacientes.</p>
+                    <a asp-controller="Pacientes" asp-action="Index" class="btn btn-primary mt-auto align-self-start">Gestionar pacientes</a>
+                </div>
+            </article>
+        </div>
+        <div class="col-md-4">
+            <article class="dashboard-card card h-100">
+                <div class="card-body d-flex flex-column p-4">
+                    <h2 class="h4 card-title">Doctores</h2>
+                    <p class="card-text text-secondary">Administre los datos de los doctores y sus especialidades.</p>
+                    <a asp-controller="Doctores" asp-action="Index" class="btn btn-primary mt-auto align-self-start">Gestionar doctores</a>
+                </div>
+            </article>
+        </div>
+        <div class="col-md-4">
+            <article class="dashboard-card card h-100">
+                <div class="card-body d-flex flex-column p-4">
+                    <h2 class="h4 card-title">Citas médicas</h2>
+                    <p class="card-text text-secondary">Programe citas y revise su fecha, paciente, doctor y estado.</p>
+                    <a asp-controller="Citas" asp-action="Index" class="btn btn-success mt-auto align-self-start">Ver citas</a>
+                </div>
+            </article>
+        </div>
+    </div>
+</section>
