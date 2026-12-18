@@ -1,0 +1,262 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\xampp\\htdocs\\EvaluacionParcial2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{00040A12-85A2-453F-A41E-ECF8CCD11506}|EvaluacionParcial2.csproj|c:\\xampp\\htdocs\\evaluacionparcial2\\controllers\\doctorescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{00040A12-85A2-453F-A41E-ECF8CCD11506}|EvaluacionParcial2.csproj|solutionrelative:controllers\\doctorescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00040A12-85A2-453F-A41E-ECF8CCD11506}|EvaluacionParcial2.csproj|c:\\xampp\\htdocs\\evaluacionparcial2\\controllers\\citascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{00040A12-85A2-453F-A41E-ECF8CCD11506}|EvaluacionParcial2.csproj|solutionrelative:controllers\\citascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00040A12-85A2-453F-A41E-ECF8CCD11506}|EvaluacionParcial2.csproj|c:\\xampp\\htdocs\\evaluacionparcial2\\views\\doctores\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{00040A12-85A2-453F-A41E-ECF8CCD11506}|EvaluacionParcial2.csproj|solutionrelative:views\\doctores\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00040A12-85A2-453F-A41E-ECF8CCD11506}|EvaluacionParcial2.csproj|c:\\xampp\\htdocs\\evaluacionparcial2\\views\\doctores\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{00040A12-85A2-453F-A41E-ECF8CCD11506}|EvaluacionParcial2.csproj|solutionrelative:views\\doctores\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00040A12-85A2-453F-A41E-ECF8CCD11506}|EvaluacionParcial2.csproj|c:\\xampp\\htdocs\\evaluacionparcial2\\views\\doctores\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{00040A12-85A2-453F-A41E-ECF8CCD11506}|EvaluacionParcial2.csproj|solutionrelative:views\\doctores\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00040A12-85A2-453F-A41E-ECF8CCD11506}|EvaluacionParcial2.csproj|c:\\xampp\\htdocs\\evaluacionparcial2\\views\\shared\\_doctoresdelete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{00040A12-85A2-453F-A41E-ECF8CCD11506}|EvaluacionParcial2.csproj|solutionrelative:views\\shared\\_doctoresdelete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\xampp\\htdocs\\EvaluacionParcial2\\Controllers\\PacientesController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Controllers\\PacientesController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\xampp\\htdocs\\EvaluacionParcial2\\Models\\HospitalDbContext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Models\\HospitalDbContext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00040A12-85A2-453F-A41E-ECF8CCD11506}|EvaluacionParcial2.csproj|c:\\xampp\\htdocs\\evaluacionparcial2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{00040A12-85A2-453F-A41E-ECF8CCD11506}|EvaluacionParcial2.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00040A12-85A2-453F-A41E-ECF8CCD11506}|EvaluacionParcial2.csproj|c:\\xampp\\htdocs\\evaluacionparcial2\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{00040A12-85A2-453F-A41E-ECF8CCD11506}|EvaluacionParcial2.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00040A12-85A2-453F-A41E-ECF8CCD11506}|EvaluacionParcial2.csproj|c:\\xampp\\htdocs\\evaluacionparcial2\\views\\doctores\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{00040A12-85A2-453F-A41E-ECF8CCD11506}|EvaluacionParcial2.csproj|solutionrelative:views\\doctores\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00040A12-85A2-453F-A41E-ECF8CCD11506}|EvaluacionParcial2.csproj|c:\\xampp\\htdocs\\evaluacionparcial2\\views\\shared\\_doctorespartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{00040A12-85A2-453F-A41E-ECF8CCD11506}|EvaluacionParcial2.csproj|solutionrelative:views\\shared\\_doctorespartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00040A12-85A2-453F-A41E-ECF8CCD11506}|EvaluacionParcial2.csproj|c:\\xampp\\htdocs\\evaluacionparcial2\\views\\doctores\\_doctores.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{00040A12-85A2-453F-A41E-ECF8CCD11506}|EvaluacionParcial2.csproj|solutionrelative:views\\doctores\\_doctores.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\xampp\\htdocs\\EvaluacionParcial2\\Views\\Doctores\\Create.cshtml",
+              "RelativeDocumentMoniker": "Views\\Doctores\\Create.cshtml",
+              "ToolTip": "C:\\xampp\\htdocs\\EvaluacionParcial2\\Views\\Doctores\\Create.cshtml",
+              "RelativeToolTip": "Views\\Doctores\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACgAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-18T18:21:48.048Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\xampp\\htdocs\\EvaluacionParcial2\\Views\\Doctores\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Doctores\\Index.cshtml",
+              "ToolTip": "C:\\xampp\\htdocs\\EvaluacionParcial2\\Views\\Doctores\\Index.cshtml",
+              "RelativeToolTip": "Views\\Doctores\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACcAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-18T18:21:47.675Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\xampp\\htdocs\\EvaluacionParcial2\\Views\\Doctores\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Views\\Doctores\\Edit.cshtml",
+              "ToolTip": "C:\\xampp\\htdocs\\EvaluacionParcial2\\Views\\Doctores\\Edit.cshtml",
+              "RelativeToolTip": "Views\\Doctores\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACgAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-18T18:21:46.657Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CitasController.cs",
+              "DocumentMoniker": "C:\\xampp\\htdocs\\EvaluacionParcial2\\Controllers\\CitasController.cs",
+              "RelativeDocumentMoniker": "Controllers\\CitasController.cs",
+              "ToolTip": "C:\\xampp\\htdocs\\EvaluacionParcial2\\Controllers\\CitasController.cs",
+              "RelativeToolTip": "Controllers\\CitasController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-18T18:19:19.362Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DoctoresController.cs",
+              "DocumentMoniker": "C:\\xampp\\htdocs\\EvaluacionParcial2\\Controllers\\DoctoresController.cs",
+              "RelativeDocumentMoniker": "Controllers\\DoctoresController.cs",
+              "ToolTip": "C:\\xampp\\htdocs\\EvaluacionParcial2\\Controllers\\DoctoresController.cs",
+              "RelativeToolTip": "Controllers\\DoctoresController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAIwAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-18T18:22:16.944Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "_DoctoresDelete.cshtml",
+              "DocumentMoniker": "C:\\xampp\\htdocs\\EvaluacionParcial2\\Views\\Shared\\_DoctoresDelete.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_DoctoresDelete.cshtml",
+              "ToolTip": "C:\\xampp\\htdocs\\EvaluacionParcial2\\Views\\Shared\\_DoctoresDelete.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_DoctoresDelete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-18T18:22:16.696Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "_Doctores.cshtml",
+              "DocumentMoniker": "C:\\xampp\\htdocs\\EvaluacionParcial2\\Views\\Doctores\\_Doctores.cshtml",
+              "RelativeDocumentMoniker": "Views\\Doctores\\_Doctores.cshtml",
+              "ToolTip": "C:\\xampp\\htdocs\\EvaluacionParcial2\\Views\\Doctores\\_Doctores.cshtml",
+              "RelativeToolTip": "Views\\Doctores\\_Doctores.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACcAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-18T18:22:17.078Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "_DoctoresPartial.cshtml",
+              "DocumentMoniker": "C:\\xampp\\htdocs\\EvaluacionParcial2\\Views\\Shared\\_DoctoresPartial.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_DoctoresPartial.cshtml",
+              "ToolTip": "C:\\xampp\\htdocs\\EvaluacionParcial2\\Views\\Shared\\_DoctoresPartial.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_DoctoresPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-18T18:22:17.016Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\xampp\\htdocs\\EvaluacionParcial2\\Views\\Doctores\\Details.cshtml",
+              "RelativeDocumentMoniker": "Views\\Doctores\\Details.cshtml",
+              "ToolTip": "C:\\xampp\\htdocs\\EvaluacionParcial2\\Views\\Doctores\\Details.cshtml",
+              "RelativeToolTip": "Views\\Doctores\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-18T18:21:37.784Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "PacientesController.cs",
+              "DocumentMoniker": "C:\\xampp\\htdocs\\EvaluacionParcial2\\Controllers\\PacientesController.cs",
+              "RelativeDocumentMoniker": "Controllers\\PacientesController.cs",
+              "ToolTip": "C:\\xampp\\htdocs\\EvaluacionParcial2\\Controllers\\PacientesController.cs",
+              "RelativeToolTip": "Controllers\\PacientesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-18T18:17:34.468Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\xampp\\htdocs\\EvaluacionParcial2\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\xampp\\htdocs\\EvaluacionParcial2\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-18T17:36:09.295Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\xampp\\htdocs\\EvaluacionParcial2\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\xampp\\htdocs\\EvaluacionParcial2\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-18T17:28:47.548Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "HospitalDbContext.cs",
+              "DocumentMoniker": "C:\\xampp\\htdocs\\EvaluacionParcial2\\Models\\HospitalDbContext.cs",
+              "RelativeDocumentMoniker": "Models\\HospitalDbContext.cs",
+              "ToolTip": "C:\\xampp\\htdocs\\EvaluacionParcial2\\Models\\HospitalDbContext.cs",
+              "RelativeToolTip": "Models\\HospitalDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-18T17:22:58.752Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
